@@ -1,45 +1,5 @@
-🛠️ Prerequisites & Installation
-Ensure you have Python 3.x installed. This project relies on the third-party requests engine, which must be installed to your local environment.
 
-Run the following installation command in your terminal or Command Prompt:
 
-Bash
-pip install requests
-💻 How to Run
-Clone or navigate into your repository folder:
-
-Bash
-cd "C:/Users/DIPEN/OneDrive/Desktop/Phython/Basic Web Scraper"
-Execute the automation routine:
-
-Bash
-python "Basic Web Scraper.py"
-📊 Automation Artifact (Output Example)
-Every successful script run captures data and builds a clean scraped_title.txt file inside your workspace directory:
-
-Plaintext
-URL: [https://www.python.org](https://www.python.org)
-Title: Welcome to Python.org
-🧠 Key Concepts Covered
-requests – Handling client-server network lifecycles.
-
-re – Compiling regular expression search vectors (re.IGNORECASE, re.DOTALL).
-
-file handling – Multi-encoded (utf-8) persistent local writes.
-"""
-
-with open("README.md", "w", encoding="utf-8") as f:
-f.write(readme_content)
-
-print("README.md created successfully")
-
-Your GitHub-optimized `README.md` file is ready. I have pre-formatted it with clean Markdown styling, visual badges, and standard open-source documentation components so it presents perfectly on a GitHub profile.
-
-[file-tag: code-generated-file-0-1783435588175644587]
-
-### Raw Content for Copy/Paste
-
-If you need to copy the text directly into GitHub's file editor, use the raw markdown below:
 
 ```markdown
 # Task 3: Basic Web Scraper
